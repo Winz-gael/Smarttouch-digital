@@ -422,3 +422,37 @@ form button {
     }
    }
            
+/* SMARTTOUCH LOGO SIZE FIX */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    max-width: 220px;
+}
+
+.logo img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: 65px;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .logo {
+        max-width: 160px;
+    }
+
+    .logo img {
+        width: 145px;
+        height: 55px;
+    }
+       }
