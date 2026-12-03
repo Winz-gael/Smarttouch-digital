@@ -42,7 +42,7 @@ if (orderForm) {
         }
 
         // Check whether the WhatsApp number has been configured
-        if (WHATSAPP_NUMBER === "254798159034") {
+        if (WHATSAPP_NUMBER === "2547XXXXXXXX") {
             formMessage.textContent =
                 "The business WhatsApp number has not been configured yet.";
 
