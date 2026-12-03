@@ -7,7 +7,7 @@
 // Replace this with your business WhatsApp number.
 // Use international format without + or spaces.
 // Example format: 2547XXXXXXXX
-const WHATSAPP_NUMBER = "254798159234";
+const WHATSAPP_NUMBER = "254798159034";
 
 // Get the order form
 const orderForm = document.getElementById("orderForm");
@@ -42,7 +42,7 @@ if (orderForm) {
         }
 
         // Check whether the WhatsApp number has been configured
-        if (WHATSAPP_NUMBER === "254798159234") {
+        if (WHATSAPP_NUMBER === "254798159034") {
             formMessage.textContent =
                 "The business WhatsApp number has not been configured yet.";
 
