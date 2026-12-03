@@ -376,3 +376,12 @@ form .primary-button {
   }
 
 }
+/* SmartTouch official brand image */
+.brand-banner {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    margin: 0 auto 25px;
+    border-radius: 12px;
+}
