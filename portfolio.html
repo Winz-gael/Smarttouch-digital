@@ -2,21 +2,80 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Portfolio | SmartTouch Digital Services</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.portfolio-intro {
+    text-align: center;
+    padding: 45px 20px;
+}
 
-    <meta name="description" content="Explore sample work from SmartTouch Digital Services.">
+.portfolio-intro h1 {
+    color: #102a43;
+}
 
-    <title>Our Portfolio | SmartTouch Digital Services</title>
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: 20px auto 50px;
+    padding: 0 20px;
+}
 
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+.portfolio-item {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.portfolio-item h2 {
+    color: #102a43;
+    font-size: 20px;
+}
+
+.portfolio-item p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.preview-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 18px;
+    background: #102a43;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.preview-button:hover {
+    background: #e8a9c5;
+    color: #102a43;
+}
+
+.demo-label {
+    display: inline-block;
+    background: #f8e8ef;
+    color: #743c58;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+</style>
 </head>
 
 <body>
 
 <header class="header">
-    <div class="logo">SmartTouch</div>
+    <div class="logo">
+        <img src="assets/images/smarttouch-logo.png"
+             alt="SmartTouch Digital Services Logo">
+    </div>
 
     <nav class="navigation">
         <a href="index.html">Home</a>
@@ -27,107 +86,82 @@
     </nav>
 </header>
 
-<main>
+<section class="portfolio-intro">
+    <h1>Our Portfolio</h1>
 
-    <section class="hero">
-        <div class="hero-content">
+    <p>
+        Explore examples of digital work created to demonstrate
+        the services offered by SmartTouch Digital Services.
+    </p>
 
-            <h1>Our Portfolio</h1>
+    <p><strong>Smart Solutions. Digital Excellence.</strong></p>
+</section>
 
-            <p class="hero-description">
-                A showcase of digital creativity,
-                organisation and professional solutions.
-            </p>
+<section class="portfolio-grid">
 
-        </div>
-    </section>
-
-    <section class="section">
-
-        <h2>Explore Our Work</h2>
-
+    <div class="portfolio-item">
+        <span class="demo-label">DEMONSTRATION PROJECT</span>
+        <h2>Professional CV Design</h2>
         <p>
-            Browse our sample projects and discover
-            the quality of work we aim to deliver.
+            A clean and professional CV layout designed
+            to present qualifications, skills and experience.
         </p>
+        <a href="assets/samples/sample-cv.html"
+           class="preview-button">View Sample</a>
+    </div>
 
-        <div class="service-grid">
-
-            <div class="service-card">
-                <h3>CV Design</h3>
-
-                <p>
-                    Clean and professional CV layouts
-                    designed to present qualifications
-                    and experience clearly.
-                </p>
-
-                <span>Document Services</span>
-            </div>
-
-            <div class="service-card">
-                <h3>Data Management</h3>
-
-                <p>
-                    Structured spreadsheet layouts
-                    for organising information
-                    and managing records.
-                </p>
-
-                <span>Data Services</span>
-            </div>
-
-            <div class="service-card">
-                <h3>Document Formatting</h3>
-
-                <p>
-                    Well-organised reports, letters
-                    and other business documents
-                    with consistent formatting.
-                </p>
-
-                <span>Document Services</span>
-            </div>
-
-            <div class="service-card">
-                <h3>Website Design</h3>
-
-                <p>
-                    Responsive website layouts
-                    for individuals and small businesses.
-                </p>
-
-                <span>Web Services</span>
-            </div>
-
-        </div>
-
-    </section>
-
-    <section class="section">
-
-        <h2>Have a Project in Mind?</h2>
-
+    <div class="portfolio-item">
+        <span class="demo-label">DEMONSTRATION PROJECT</span>
+        <h2>Data Management</h2>
         <p>
-            Let us discuss your requirements
-            and find a suitable digital solution.
+            A sample records dashboard showing organised
+            information in a professional table format.
         </p>
+        <a href="assets/samples/data-management.html"
+           class="preview-button">View Sample</a>
+    </div>
 
-        <a href="contact.html" class="primary-button">
-            Start Your Project
-        </a>
+    <div class="portfolio-item">
+        <span class="demo-label">DEMONSTRATION PROJECT</span>
+        <h2>Document Formatting</h2>
+        <p>
+            An example of a professionally formatted
+            business letter and official document.
+        </p>
+        <a href="assets/samples/business-document.html"
+           class="preview-button">View Sample</a>
+    </div>
 
-    </section>
+    <div class="portfolio-item">
+        <span class="demo-label">DEMONSTRATION PROJECT</span>
+        <h2>Website Design</h2>
+        <p>
+            A responsive sample website demonstrating
+            a simple business website layout.
+        </p>
+        <a href="assets/samples/website-design.html"
+           class="preview-button">View Sample</a>
+    </div>
 
-</main>
+</section>
+
+<section class="portfolio-intro">
+    <h2>Need a Digital Service?</h2>
+    <p>Let SmartTouch help you with your next project.</p>
+
+    <a href="contact.html" class="preview-button">
+        Contact Us
+    </a>
+</section>
 
 <footer class="footer">
-    <p>
-        &copy; 2026 SmartTouch Digital Services.
-        All rights reserved.
-    </p>
+    <p>© 2026 SmartTouch Digital Services. All Rights Reserved.</p>
+    <p>Smart Solutions. Digital Excellence.</p>
 </footer>
 
+<script src="script.js"></script>
+
 </body>
-      </html>
+</html>
+
   
