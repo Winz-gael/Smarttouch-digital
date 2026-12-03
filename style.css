@@ -342,3 +342,83 @@ form button {
    }
 
 
+/* ==================================
+   SMARTTOUCH PROFESSIONAL FOOTER
+================================== */
+
+.footer {
+    background: #102a43;
+    color: #ffffff;
+    padding: 40px 20px 20px;
+    margin-top: 40px;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.footer h2 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.footer h3 {
+    color: #f2b8d0;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.footer p {
+    color: #e1e8f0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #f2b8d0;
+}
+
+.footer-bottom {
+    border-top: 1px solid #52677e;
+    margin-top: 30px;
+    padding-top: 18px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    margin: 5px;
+}
+
+.footer-accent {
+    color: #f2b8d0;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 30px 18px 18px;
+    }
+
+    .footer-container {
+        gap: 22px;
+    }
+   }
+           
