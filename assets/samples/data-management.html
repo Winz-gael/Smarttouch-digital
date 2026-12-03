@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Management Sample | SmartTouch</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #f1f4f8;
+    font-family: Arial, sans-serif;
+    color: #263247;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h1 { color: #102a43; }
+
+.subtitle { color: #68778a; }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.card {
+    background: #edf3fa;
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 4px solid #e8a9c5;
+}
+
+.card strong {
+    display: block;
+    font-size: 25px;
+    margin-top: 8px;
+    color: #102a43;
+}
+
+.table-wrap { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+th, td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #e5e9ef;
+    font-size: 14px;
+}
+
+th {
+    background: #102a43;
+    color: white;
+}
+
+.status {
+    color: #167548;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 25px;
+    padding: 15px;
+    text-align: center;
+    background: #f5f6fa;
+    font-size: 12px;
+}
+
+@media(max-width: 500px) {
+    body { padding: 10px; }
+    .container { padding: 16px; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>Records Management Dashboard</h1>
+    <p class="subtitle">
+        Sample data organisation and reporting dashboard
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            Total Records
+            <strong>5</strong>
+        </div>
+
+        <div class="card">
+            Active Records
+            <strong>4</strong>
+        </div>
+
+        <div class="card">
+            Completed Tasks
+            <strong>3</strong>
+        </div>
+    </div>
+
+    <h2>Sample Records</h2>
+
+    <div class="table-wrap">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Jane Doe</td>
+                <td>Student</td>
+                <td>02/12/2026</td>
+                <td class="status">Active</td>
+            </tr>
+
+            <tr>
+                <td>002</td>
+                <td>John Smith</td>
+                <td>Customer</td>
+                <td>02/12/2026</td>
+                <td class="status">Active</td>
+            </tr>
+
+            <tr>
+                <td>003</td>
+                <td>Mary Jones</td>
+                <td>Student</td>
+                <td>01/12/2026</td>
+                <td class="status">Active</td>
+            </tr>
+
+            <tr>
+                <td>004</td>
+                <td>Peter Brown</td>
+                <td>Customer</td>
+                <td>30/11/2026</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>005</td>
+                <td>Lucy Green</td>
+                <td>Student</td>
+                <td>29/11/2026</td>
+                <td>Completed</td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+
+    <footer>
+        Fictional demonstration records | SmartTouch Digital Services
+    </footer>
+
+</div>
+</body>
+  </html>
+  
