@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SmartTouch | Digital Services</title>
+
+  <meta name="description"
+    content="Professional and affordable digital services by SmartTouch.">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#home" class="logo">Smart<span>Touch.</span></a>
+
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO SMARTTOUCH</p>
+
+        <h1>
+          Digital solutions<br>
+          <span>made simple.</span>
+        </h1>
+
+        <p class="hero-description">
+          We provide affordable and professional digital
+          services to individuals and small businesses.
+        </p>
+
+        <a href="#services" class="primary-button">
+          Explore Our Services
+        </a>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT WE OFFER</p>
+        <h2>Our Services</h2>
+        <p>Quality services designed to make your work easier.</p>
+      </div>
+
+      <div class="service-grid">
+
+        <article class="service-card">
+          <div class="service-icon">📄</div>
+          <h3>CV Creation</h3>
+          <p>Professional CV design and formatting.</p>
+          <strong>From KSh 150</strong>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">⌨️</div>
+          <h3>Typing Services</h3>
+          <p>Accurate typing and document preparation.</p>
+          <strong>From KSh 20/page</strong>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>Poster Design</h3>
+          <p>Creative promotional posters for businesses.</p>
+          <strong>From KSh 150</strong>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">📝</div>
+          <h3>Document Formatting</h3>
+          <p>Neat and professional document layouts.</p>
+          <strong>From KSh 100</strong>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW US</p>
+        <h2>About SmartTouch</h2>
+      </div>
+
+      <p class="about-description">
+        SmartTouch Digital Services helps individuals
+        and businesses access affordable digital solutions.
+        Our focus is quality, reliability and customer
+        satisfaction.
+      </p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">LET'S WORK TOGETHER</p>
+        <h2>Need a digital service?</h2>
+        <p>Tell us what you need and we'll be happy to help.</p>
+      </div>
+
+      <form id="orderForm">
+
+        <label for="customerName">Your name</label>
+        <input
+          type="text"
+          id="customerName"
+          placeholder="Enter your name"
+          required
+        >
+
+        <label for="service">Choose a service</label>
+        <select id="service" required>
+          <option value="">Select a service</option>
+          <option>CV Creation</option>
+          <option>Typing Services</option>
+          <option>Poster Design</option>
+          <option>Document Formatting</option>
+        </select>
+
+        <label for="details">Describe your request</label>
+        <textarea
+          id="details"
+          placeholder="Tell us what you need..."
+          required
+        ></textarea>
+
+        <button type="submit" class="primary-button">
+          Send Order
+        </button>
+
+        <p id="formMessage" class="form-message"></p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">Smart<span>Touch.</span></a>
+    <p>Affordable. Simple. Professional.</p>
+    <p>© 2026 SmartTouch Digital Services.</p>
+  </footer>
+
+</body>
+</html>
+  
