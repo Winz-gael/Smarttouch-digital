@@ -1,387 +1,344 @@
 
-/* =================================
+/* =====================================
    SMARTTOUCH DIGITAL SERVICES
-   Main stylesheet
-================================= */
-
-/* 1. GLOBAL SETTINGS */
+   Official Corporate Website Styling
+===================================== */
 
 :root {
-  --primary: #d982a9;
-  --primary-dark: #b85e88;
-  --dark: #24232b;
-  --light: #fff7fa;
-  --white: #ffffff;
-  --text: #45434d;
-  --muted: #77737d;
-  --border: #eee5ea;
-  --shadow: 0 8px 25px rgba(40, 25, 35, 0.07);
+    --navy: #17243A;
+    --pink: #D68BAE;
+    --white: #FFFFFF;
+    --charcoal: #252525;
+    --light-bg: #F7F8FC;
+    --border: #E5E7EB;
 }
 
+/* GENERAL RESET */
+
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--white);
-  color: var(--dark);
-  line-height: 1.7;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--white);
+    color: var(--charcoal);
+    line-height: 1.7;
 }
 
-/* 2. HEADER */
+/* HEADER */
 
 .header {
-  width: 100%;
-  padding: 18px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  background: var(--white);
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 100;
+    background: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 5%;
+    gap: 14px;
+    border-bottom: 1px solid var(--border);
 }
 
 .logo {
-  color: var(--dark);
-  font-size: 26px;
-  font-weight: 800;
-  text-decoration: none;
-  letter-spacing: -1px;
-}
-
-.logo span {
-  color: var(--primary);
+    color: var(--navy);
+    font-size: 30px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -1px;
 }
 
 .navigation {
-  display: flex;
-  gap: 25px;
-  flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
 }
 
 .navigation a {
-  color: var(--dark);
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: 0.3s;
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s ease;
 }
 
 .navigation a:hover {
-  color: var(--primary-dark);
+    color: var(--pink);
 }
 
-/* 3. HERO SECTION */
+/* HERO SECTION */
 
 .hero {
-  min-height: 540px;
-  padding: 90px 7%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background:
-    radial-gradient(
-      circle at top right,
-      #f8dce9,
-      transparent 45%
-    ),
-    var(--light);
+    background: linear-gradient(
+        135deg,
+        #FDF7FA,
+        #FCEAF2
+    );
+    padding: 65px 20px;
+    text-align: center;
 }
 
 .hero-content {
-  max-width: 760px;
+    max-width: 850px;
+    margin: auto;
 }
 
-.eyebrow {
-  color: var(--primary-dark);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  margin-bottom: 15px;
+.brand-banner {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto 30px;
+    border-radius: 12px;
 }
 
 .hero h1 {
-  font-size: clamp(38px, 7vw, 65px);
-  line-height: 1.15;
-  letter-spacing: -2px;
-  margin-bottom: 22px;
+    color: var(--navy);
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
 }
 
 .hero h1 span {
-  color: var(--primary-dark);
+    color: var(--pink);
 }
 
 .hero-description {
-  max-width: 600px;
-  margin: auto;
-  color: var(--muted);
-  font-size: 17px;
+    color: #555555;
+    font-size: 18px;
+    margin-bottom: 30px;
 }
 
-/* 4. BUTTONS */
+/* BUTTONS */
 
 .primary-button {
-  display: inline-block;
-  padding: 14px 27px;
-  margin-top: 25px;
-  border: none;
-  border-radius: 7px;
-  background: var(--primary);
-  color: var(--white);
-  font-size: 15px;
-  font-weight: 700;
-  text-decoration: none;
-  cursor: pointer;
-  transition: 0.3s;
+    display: inline-block;
+    background: var(--navy);
+    color: var(--white);
+    padding: 14px 26px;
+    border: 2px solid var(--navy);
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
 .primary-button:hover {
-  background: var(--primary-dark);
-  transform: translateY(-2px);
+    background: var(--pink);
+    border-color: var(--pink);
+    color: var(--white);
 }
 
-/* 5. GENERAL SECTIONS */
+/* GENERAL SECTIONS */
 
 .section {
-  padding: 75px 7%;
-  text-align: center;
+    padding: 65px 7%;
+    text-align: center;
 }
 
-.section-heading {
-  max-width: 650px;
-  margin: 0 auto 40px;
+.section h2 {
+    color: var(--navy);
+    font-size: 29px;
+    margin-bottom: 18px;
 }
 
-.section-heading h2 {
-  font-size: 34px;
-  margin-bottom: 10px;
+.section p {
+    max-width: 850px;
+    margin: 0 auto 22px;
+    color: #555555;
+    font-size: 17px;
 }
 
-.section-heading > p:not(.eyebrow) {
-  color: var(--muted);
-}
-
-/* 6. SERVICES */
+/* SERVICES */
 
 .service-grid {
-  display: grid;
-  grid-template-columns:
-    repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-  max-width: 1100px;
-  margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1100px;
+    margin: 35px auto 0;
 }
 
 .service-card {
-  background: var(--white);
-  padding: 30px 22px;
-  text-align: left;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  box-shadow: var(--shadow);
-  transition: 0.3s;
+    background: var(--white);
+    padding: 28px 22px;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--pink);
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(23, 36, 58, 0.06);
+    transition: transform 0.3s ease;
 }
 
 .service-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--primary);
-}
-
-.service-icon {
-  font-size: 35px;
-  margin-bottom: 12px;
+    transform: translateY(-5px);
 }
 
 .service-card h3 {
-  font-size: 19px;
-  margin-bottom: 10px;
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 12px;
 }
 
 .service-card p {
-  color: var(--muted);
-  font-size: 14px;
+    font-size: 15px;
+    margin-bottom: 20px;
 }
 
-.service-card strong {
-  display: block;
-  color: var(--primary-dark);
-  margin-top: 15px;
-}
-
-/* 7. ABOUT SECTION */
-
-.about {
-  background: var(--light);
-}
-
-.about-description {
-  max-width: 700px;
-  margin: auto;
-  color: var(--text);
-  font-size: 16px;
-}
-
-/* 8. CONTACT AND ORDER FORM */
+/* CONTACT FORM */
 
 .contact {
-  background: #fffafd;
+    background: #FDF7FA;
 }
 
 form {
-  max-width: 570px;
-  margin: auto;
-  padding: 30px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 13px;
-  box-shadow: var(--shadow);
-  text-align: left;
+    max-width: 600px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(23, 36, 58, 0.06);
+    text-align: left;
 }
 
 form label {
-  display: block;
-  margin: 17px 0 7px;
-  font-size: 14px;
-  font-weight: 700;
+    display: block;
+    margin: 18px 0 8px;
+    color: var(--navy);
+    font-weight: 700;
 }
 
 form input,
 form select,
 form textarea {
-  width: 100%;
-  padding: 14px;
-  border: 1px solid #ded8de;
-  border-radius: 7px;
-  background: var(--white);
-  color: var(--dark);
-  font-size: 15px;
-  font-family: inherit;
-  outline: none;
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D5D9E0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    background: var(--white);
+    color: var(--charcoal);
 }
 
 form input:focus,
 form select:focus,
 form textarea:focus {
-  border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(217, 130, 169, 0.12);
+    outline: 2px solid var(--pink);
+    border-color: var(--pink);
 }
 
 form textarea {
-  min-height: 120px;
-  resize: vertical;
+    resize: vertical;
 }
 
-form .primary-button {
-  width: 100%;
+form button {
+    width: 100%;
+    margin-top: 24px;
 }
 
-.form-message {
-  margin-top: 12px;
-  font-size: 13px;
-  color: var(--primary-dark);
+#formMessage {
+    margin-top: 12px;
+    font-size: 15px;
 }
 
-/* 9. FOOTER */
+/* FOOTER */
 
 .footer {
-  background: var(--dark);
-  color: #dedbe1;
-  padding: 35px 7%;
-  text-align: center;
-}
-
-.footer .logo {
-  display: inline-block;
-  color: var(--white);
-  margin-bottom: 10px;
+    background: var(--navy);
+    color: var(--white);
+    padding: 28px 15px;
+    text-align: center;
 }
 
 .footer p {
-  font-size: 13px;
-  margin-top: 5px;
-  color: #c7c3ca;
+    margin: 0;
+    font-size: 14px;
 }
 
-/* 10. MOBILE RESPONSIVENESS */
+/* TABLET AND MOBILE RESPONSIVENESS */
 
-@media (max-width: 700px) {
+@media (max-width: 768px) {
 
-  .header {
-    flex-direction: column;
-    padding: 15px 5%;
-  }
+    .header {
+        padding: 17px 12px;
+    }
 
-  .navigation {
-    justify-content: center;
-    gap: 15px;
-  }
+    .logo {
+        font-size: 27px;
+    }
 
-  .navigation a {
-    font-size: 13px;
-  }
+    .navigation {
+        gap: 17px;
+    }
 
-  .hero {
-    min-height: 460px;
-    padding: 65px 6%;
-  }
+    .navigation a {
+        font-size: 14px;
+    }
 
-  .hero h1 {
-    font-size: 42px;
-  }
+    .hero {
+        padding: 45px 18px;
+    }
 
-  .hero-description {
-    font-size: 15px;
-  }
+    .hero h1 {
+        font-size: 32px;
+    }
 
-  .section {
-    padding: 55px 6%;
-  }
+    .hero-description {
+        font-size: 16px;
+    }
 
-  .section-heading h2 {
-    font-size: 28px;
-  }
+    .section {
+        padding: 48px 20px;
+    }
 
-  form {
-    padding: 22px 17px;
-  }
+    .section h2 {
+        font-size: 25px;
+    }
 
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    form {
+        padding: 22px 17px;
+    }
+
+    .brand-banner {
+        max-width: 100%;
+    }
 }
 
-/* 11. SMALL PHONE SCREENS */
+/* SMALL PHONES */
 
 @media (max-width: 380px) {
 
-  .navigation {
-    gap: 10px;
-  }
+    .navigation {
+        gap: 12px;
+    }
 
-  .navigation a {
-    font-size: 12px;
-  }
+    .navigation a {
+        font-size: 13px;
+    }
 
-  .hero h1 {
-    font-size: 35px;
-  }
+    .hero h1 {
+        font-size: 27px;
+    }
 
-  .logo {
-    font-size: 23px;
-  }
+    .primary-button {
+        font-size: 14px;
+        padding: 12px 18px;
+    }
+   }
 
-}
-/* SmartTouch official brand image */
-.brand-banner {
-    display: block;
-    width: 100%;
-    max-width: 550px;
-    height: auto;
-    margin: 0 auto 25px;
-    border-radius: 12px;
-}
+
