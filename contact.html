@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact SmartTouch Digital Services and request a digital service.">
+    <title>Contact Us | SmartTouch Digital Services</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">SmartTouch</div>
+
+    <nav class="navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Contact SmartTouch</h1>
+
+            <p class="hero-description">
+                We are ready to hear from you.
+                Tell us what digital service you need.
+            </p>
+        </div>
+    </section>
+
+    <section class="section contact">
+
+        <h2>Send Us a Service Request</h2>
+
+        <p>
+            Complete the form below. Your request will be
+            prepared as a WhatsApp message.
+        </p>
+
+        <form id="orderForm">
+
+            <label for="customerName">Your Name</label>
+
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label for="service">Select a Service</label>
+
+            <select id="service" required>
+                <option value="">Choose a service</option>
+                <option value="Typing Services">Typing Services</option>
+                <option value="CV Preparation">CV Preparation</option>
+                <option value="Data Entry">Data Entry</option>
+                <option value="Website Design">Website Design</option>
+                <option value="Document Formatting">Document Formatting</option>
+                <option value="Digital Assistance">Digital Assistance</option>
+                <option value="Other Service">Other Service</option>
+            </select>
+
+            <label for="details">Describe What You Need</label>
+
+            <textarea
+                id="details"
+                rows="5"
+                placeholder="Explain the service you need..."
+                required
+            ></textarea>
+
+            <button type="submit" class="primary-button">
+                Submit Request via WhatsApp
+            </button>
+
+            <p id="formMessage" role="status"></p>
+
+        </form>
+
+    </section>
+
+    <section class="section">
+        <h2>Why Contact Us?</h2>
+
+        <p>
+            We aim to understand your needs, communicate clearly
+            and provide suitable digital solutions.
+        </p>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>&copy; 2026 SmartTouch Digital Services. All rights reserved.</p>
+</footer>
+
+</body>
+  </html>
+    
